@@ -3,14 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Privacy Policy - Tomisha Studios</title>
+
     <style>
         :root {
             --color-dark: #14100D;
             --color-accent: #FF5535;
             --color-light: #F7F3EC;
             --color-subtext: #8C8478;
-            --font-main: 'Century Gothic', 'Poppins', 'Segoe UI', sans-serif;
+            --font-main: "Century Gothic", "Poppins", "Segoe UI", sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
         }
 
         body {
@@ -23,55 +29,56 @@
         }
 
         .container {
+            width: 100%;
             max-width: 800px;
             margin: 0 auto;
             padding: 40px 20px;
         }
 
         header {
-            text-align: center;
             margin-bottom: 50px;
+            text-align: center;
         }
 
-        /* SVG Logo Scaling */
         header svg {
+            width: 100%;
             max-width: 350px;
             height: auto;
             margin-bottom: 20px;
         }
 
         h1 {
-            text-align: center;
-            font-size: 2.2rem;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            margin-bottom: 10px;
+            margin: 0 0 10px;
             color: var(--color-dark);
+            font-size: 2.2rem;
+            letter-spacing: 2px;
+            text-align: center;
+            text-transform: uppercase;
         }
 
         .effective-date {
-            text-align: center;
+            margin-bottom: 50px;
             color: var(--color-subtext);
             font-weight: 500;
-            margin-bottom: 50px;
+            text-align: center;
         }
 
         .content-card {
-            background-color: #ffffff;
             padding: 40px;
+            background-color: #FFFFFF;
             border-radius: 20px;
             box-shadow: 0 10px 30px rgba(20, 16, 13, 0.05);
         }
 
         h2 {
-            color: var(--color-accent);
-            font-size: 1.4rem;
             margin-top: 40px;
             margin-bottom: 15px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            border-bottom: 2px solid #f0eadd;
             padding-bottom: 8px;
+            color: var(--color-accent);
+            border-bottom: 2px solid #F0EADD;
+            font-size: 1.4rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
         }
 
         h2:first-of-type {
@@ -79,11 +86,13 @@
         }
 
         p {
+            margin-top: 0;
             margin-bottom: 15px;
             font-size: 1.05rem;
         }
 
         ul {
+            margin-top: 0;
             margin-bottom: 25px;
             padding-left: 20px;
         }
@@ -99,140 +108,575 @@
 
         a {
             color: var(--color-accent);
-            text-decoration: none;
             font-weight: bold;
+            overflow-wrap: anywhere;
+            text-decoration: none;
             transition: color 0.2s ease;
         }
 
-        a:hover {
+        a:hover,
+        a:focus {
             color: var(--color-dark);
             text-decoration: underline;
         }
 
         .contact-info {
-            background-color: var(--color-light);
-            padding: 20px;
-            border-radius: 12px;
             margin-top: 20px;
+            padding: 20px;
+            background-color: var(--color-light);
+            border-radius: 12px;
         }
-        
+
         .contact-info ul {
-            list-style: none;
+            margin-bottom: 0;
             padding-left: 0;
+            list-style: none;
+        }
+
+        .contact-info li:last-child {
             margin-bottom: 0;
         }
 
         @media (max-width: 600px) {
+            .container {
+                padding: 25px 15px;
+            }
+
             .content-card {
                 padding: 25px;
+                border-radius: 15px;
             }
+
             h1 {
                 font-size: 1.8rem;
             }
+
+            h2 {
+                font-size: 1.2rem;
+            }
+
             header svg {
                 max-width: 280px;
             }
         }
     </style>
 </head>
-<body>
 
-    <div class="container">
+<body>
+    <main class="container">
         <header>
             <!-- Tomisha Studios Logo -->
-            <svg viewBox="0 0 900 300" xmlns="http://www.w3.org/2000/svg">
+            <svg
+                viewBox="0 0 900 300"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Tomisha Studios"
+            >
                 <g>
-                    <rect x="20" y="20" width="240" height="240" rx="48" fill="#14100D"/>
-                    <circle cx="140" cy="140" r="94" fill="none" stroke="#F7F3EC" stroke-width="2" stroke-dasharray="4 10" opacity="0.35"/>
-                    <circle cx="140" cy="140" r="70" fill="#FF5535"/>
-                    <rect x="118" y="58" width="46" height="46" rx="10" fill="#14100D" transform="rotate(-28 141 81)"/>
-                    <line x1="140" y1="76" x2="140" y2="92" stroke="#F7F3EC" stroke-width="5" stroke-linecap="round"/>
-                    <rect x="176" y="168" width="14" height="30" rx="3" fill="#F7F3EC" transform="rotate(8 183 183)"/>
+                    <rect
+                        x="20"
+                        y="20"
+                        width="240"
+                        height="240"
+                        rx="48"
+                        fill="#14100D"
+                    ></rect>
+
+                    <circle
+                        cx="140"
+                        cy="140"
+                        r="94"
+                        fill="none"
+                        stroke="#F7F3EC"
+                        stroke-width="2"
+                        stroke-dasharray="4 10"
+                        opacity="0.35"
+                    ></circle>
+
+                    <circle
+                        cx="140"
+                        cy="140"
+                        r="70"
+                        fill="#FF5535"
+                    ></circle>
+
+                    <rect
+                        x="118"
+                        y="58"
+                        width="46"
+                        height="46"
+                        rx="10"
+                        fill="#14100D"
+                        transform="rotate(-28 141 81)"
+                    ></rect>
+
+                    <line
+                        x1="140"
+                        y1="76"
+                        x2="140"
+                        y2="92"
+                        stroke="#F7F3EC"
+                        stroke-width="5"
+                        stroke-linecap="round"
+                    ></line>
+
+                    <rect
+                        x="176"
+                        y="168"
+                        width="14"
+                        height="30"
+                        rx="3"
+                        fill="#F7F3EC"
+                        transform="rotate(8 183 183)"
+                    ></rect>
                 </g>
-                <text x="300" y="167" font-family="'Century Gothic', 'Poppins', 'Segoe UI', sans-serif" font-weight="700" font-size="90" letter-spacing="-2" fill="#14100D">tomisha</text>
-                <rect x="686" y="112" width="12" height="52" rx="2" fill="#FF5535"/>
-                <text x="302" y="206" font-family="'Century Gothic', 'Poppins', 'Segoe UI', sans-serif" font-weight="500" font-size="21" letter-spacing="9" fill="#8C8478">STUDIOS</text>
+
+                <text
+                    x="300"
+                    y="167"
+                    font-family="'Century Gothic', 'Poppins', 'Segoe UI', sans-serif"
+                    font-weight="700"
+                    font-size="90"
+                    letter-spacing="-2"
+                    fill="#14100D"
+                >
+                    tomisha
+                </text>
+
+                <rect
+                    x="686"
+                    y="112"
+                    width="12"
+                    height="52"
+                    rx="2"
+                    fill="#FF5535"
+                ></rect>
+
+                <text
+                    x="302"
+                    y="206"
+                    font-family="'Century Gothic', 'Poppins', 'Segoe UI', sans-serif"
+                    font-weight="500"
+                    font-size="21"
+                    letter-spacing="9"
+                    fill="#8C8478"
+                >
+                    STUDIOS
+                </text>
             </svg>
 
             <h1>Privacy Policy</h1>
-            <div class="effective-date">Effective Date: July 31, 2026</div>
+
+            <div class="effective-date">
+                Effective Date: August 1, 2026
+            </div>
         </header>
 
-        <div class="content-card">
-            <p>This Privacy Policy applies to all mobile applications, games, and related services (collectively, the "Apps") provided by <strong>Tomisha Studios</strong>. This Privacy Policy explains how we collect, use, and protect information when you use our Apps. By using any of our Apps, you agree to this Policy.</p>
+        <article class="content-card">
+            <p>
+                This Privacy Policy describes how
+                <strong>Tomisha Studios</strong> (“Tomisha Studios,” “we,” “us,”
+                or “our”) handles information when you use our mobile games,
+                applications, websites, and related services (collectively, the
+                “Services”).
+            </p>
 
-            <h2>Information We Collect</h2>
+            <p>
+                The features and third-party services used may differ between our
+                Services. Therefore, not every type of information or service
+                described below applies to every Tomisha Studios product.
+            </p>
+
+            <h2>Information We Process</h2>
+
+            <p>
+                Depending on the Service and the features you use, we may
+                process:
+            </p>
+
             <ul>
-                <li>Device information (model, OS version, language, country).</li>
-                <li>Usage analytics (events, screens, interactions).</li>
-                <li>Crash and performance data.</li>
-                <li>Account information you provide (e.g., email).</li>
-                <li>Purchase and subscription status (no full payment details stored).</li>
-                <li>Push notification tokens to deliver messages.</li>
+                <li>
+                    <strong>Device and technical information:</strong>
+                    Device type, operating-system version, app version,
+                    language, country or general region, screen characteristics,
+                    and technical identifiers.
+                </li>
+
+                <li>
+                    <strong>Gameplay and usage information:</strong>
+                    Game progress, scores, achievements, selected settings,
+                    feature interactions, advertising interactions, and other
+                    gameplay events.
+                </li>
+
+                <li>
+                    <strong>Diagnostics:</strong>
+                    Crash reports, performance data, loading times, errors, and
+                    information needed to diagnose technical problems.
+                </li>
+
+                <li>
+                    <strong>Advertising information:</strong>
+                    Advertising identifiers, app-set identifiers, IP address,
+                    approximate location inferred from an IP address, ad
+                    impressions, ad views, reward completions, and ad
+                    interactions.
+                </li>
+
+                <li>
+                    <strong>Information you provide:</strong>
+                    Such as an email address, support request, feedback, or
+                    account information when a Service offers those features.
+                </li>
+
+                <li>
+                    <strong>Purchase information:</strong>
+                    Product, entitlement, subscription, and transaction status.
+                    Payments are processed by the relevant application store,
+                    and we do not receive or store complete payment-card
+                    details.
+                </li>
             </ul>
+
+            <p>
+                Some Services save progress and preferences only on your device.
+                Removing an app or clearing its data may permanently erase
+                locally stored progress.
+            </p>
 
             <h2>How We Use Information</h2>
+
+            <p>We may use information to:</p>
+
             <ul>
-                <li>Provide and improve our Apps' functionality.</li>
-                <li>Personalize content and features.</li>
-                <li>Measure usage and better understand product performance.</li>
-                <li>Diagnose crashes and improve stability.</li>
-                <li>Send push notifications you opt into (you may disable in settings).</li>
-                <li>Validate purchases, manage subscriptions, and provide premium access.</li>
-                <li>Serve ads and measure their performance.</li>
+                <li>Provide, operate, maintain, and improve our Services.</li>
+                <li>Save game progress, preferences, unlocks, and achievements.</li>
+                <li>Adapt content to your language and device settings.</li>
+                <li>Measure gameplay, engagement, and product performance.</li>
+                <li>Detect, investigate, and correct crashes, errors, and abuse.</li>
+                <li>Provide customer support and respond to requests.</li>
+                <li>Validate purchases and restore eligible entitlements.</li>
+                <li>Display, personalize, limit, and measure advertisements.</li>
+                <li>
+                    Prevent fraud, invalid advertising activity, and security
+                    incidents.
+                </li>
+                <li>Comply with legal obligations and enforce our terms.</li>
             </ul>
 
-            <h2>Sharing of Information</h2>
+            <h2>Advertising</h2>
+
+            <p>
+                Some Tomisha Studios Services contain advertising. We may use
+                <strong>Google AdMob</strong> or other advertising providers to
+                display rewarded, interstitial, or other appropriate ad formats.
+            </p>
+
+            <p>
+                Advertising providers may automatically collect or receive
+                information such as your IP address, approximate location
+                inferred from that address, advertising or device identifiers,
+                app interactions, ad views, clicks, reward completions, and
+                diagnostic information.
+            </p>
+
+            <p>
+                Advertising providers may use this information to provide
+                advertisements, measure advertising performance, prevent fraud,
+                and, where permitted, personalize advertisements.
+            </p>
+
+            <p>
+                Where required by applicable law, we will request or manage your
+                privacy choices before requesting personalized advertising.
+                Depending on your location and choices, you may be shown
+                personalized ads, non-personalized ads, or limited ads.
+            </p>
+
+            <p>
+                You may be able to reset or delete your advertising identifier
+                or manage advertising preferences through your device or Google
+                account settings.
+            </p>
+
+            <h2>Consent and Privacy Choices</h2>
+
+            <p>
+                In regions where consent or an opt-out mechanism is required,
+                our Services may use Google’s User Messaging Platform or another
+                consent-management solution to present the applicable privacy
+                choices.
+            </p>
+
+            <p>
+                If a privacy-options control is available within a Service, you
+                may use it to review or change your choices. You may also have
+                relevant controls in your device, application-store, or Google
+                account settings.
+            </p>
+
+            <h2>Notifications</h2>
+
+            <p>
+                Some Services may offer local or push notifications, including
+                gameplay reminders, daily challenges, streak reminders, reward
+                reminders, and inactivity reminders. Notifications are sent
+                only when permitted by your device and applicable
+                operating-system settings.
+            </p>
+
+            <p>
+                You can disable notifications at any time through your device’s
+                notification settings. Some notifications may be scheduled
+                locally on your device without transmitting a push-notification
+                token to Tomisha Studios.
+            </p>
+
+            <h2>Sharing Features</h2>
+
+            <p>
+                Some Services allow you to create and share content such as
+                score cards, screenshots, achievements, or text. Sharing occurs
+                only when you choose to use the sharing feature.
+            </p>
+
+            <p>
+                The content is passed to your device’s native sharing interface.
+                The application or service you select to receive that content
+                processes it under its own privacy policy. Tomisha Studios does
+                not control how a third-party sharing destination uses
+                information you choose to send.
+            </p>
+
+            <h2>Third-Party Services</h2>
+
+            <p>
+                Depending on the particular Service, we may use third-party
+                providers such as:
+            </p>
+
             <ul>
-                <li>Analytics providers (e.g., Google Analytics for Firebase).</li>
-                <li>Crash reporting providers (e.g., Firebase Crashlytics).</li>
-                <li>Advertising partners (e.g., Google AdMob).</li>
-                <li>Google Play Billing for purchases and subscriptions.</li>
-                <li>Push notifications provider (e.g., Firebase Cloud Messaging).</li>
-                <li>Authentication providers when you sign in (e.g., email, OAuth).</li>
-                <li>Service providers that help us operate the Apps (hosting, support) under confidentiality obligations.</li>
-                <li>Legal authorities if required by law, to protect rights, or investigate misuse.</li>
+                <li>
+                    <strong>Google AdMob:</strong>
+                    Advertising, advertising measurement, and fraud prevention.
+                </li>
+
+                <li>
+                    <strong>Google Play Services:</strong>
+                    Platform functionality and related Android services.
+                </li>
+
+                <li>
+                    <strong>Google Play Billing:</strong>
+                    Purchases, subscriptions, and entitlement validation.
+                </li>
+
+                <li>
+                    <strong>Firebase Analytics:</strong>
+                    Product analytics when enabled in a particular Service.
+                </li>
+
+                <li>
+                    <strong>Firebase Crashlytics:</strong>
+                    Crash and stability reporting when enabled.
+                </li>
+
+                <li>
+                    <strong>Firebase Cloud Messaging:</strong>
+                    Push notifications when enabled.
+                </li>
+
+                <li>
+                    <strong>Authentication providers:</strong>
+                    Account access when a Service offers sign-in functionality.
+                </li>
             </ul>
+
+            <p>
+                These providers process information according to their
+                respective terms and privacy policies. Google’s Privacy Policy
+                is available at
+                <a
+                    href="https://policies.google.com/privacy"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >policies.google.com/privacy</a>.
+            </p>
+
+            <h2>When Information May Be Shared</h2>
+
+            <p>We may share information:</p>
+
+            <ul>
+                <li>
+                    With service providers that operate features on our behalf,
+                    subject to appropriate contractual or confidentiality
+                    obligations.
+                </li>
+
+                <li>
+                    With advertising, analytics, application-store, payment,
+                    hosting, authentication, and support providers when their
+                    services are used.
+                </li>
+
+                <li>
+                    When required by law, legal process, or a valid request from
+                    a competent authority.
+                </li>
+
+                <li>
+                    When reasonably necessary to protect users, enforce our
+                    rights, prevent fraud, or address security or safety
+                    concerns.
+                </li>
+
+                <li>
+                    In connection with a merger, acquisition, restructuring, or
+                    transfer of assets, subject to applicable legal
+                    requirements.
+                </li>
+            </ul>
+
+            <p>
+                We do not sell users’ personal information for money.
+            </p>
+
+            <h2>Legal Bases for Processing</h2>
+
+            <p>
+                Where applicable law requires a legal basis, we process
+                information as necessary to provide the Services, based on our
+                legitimate interests, with your consent where required, or to
+                comply with legal obligations.
+            </p>
+
+            <p>
+                You may withdraw consent at any time. Withdrawal does not affect
+                the lawfulness of processing that occurred before consent was
+                withdrawn.
+            </p>
 
             <h2>Data Retention</h2>
-            <p>We keep personal data only as long as necessary for the purposes described in this Policy or as required by law. You may request deletion of your account or certain data by contacting us at the email provided below.</p>
+
+            <p>
+                We retain information only for as long as reasonably necessary
+                to provide the Services, fulfill the purposes described in this
+                Policy, resolve disputes, prevent fraud, enforce agreements, and
+                satisfy legal requirements.
+            </p>
+
+            <p>
+                Retention periods may differ depending on the information, the
+                Service, and the third-party provider involved. Information
+                stored only on your device remains there until it is removed
+                through the app or device.
+            </p>
 
             <h2>Security</h2>
-            <p>We implement reasonable technical and organizational measures to protect information. However, no method of transmission or storage is 100% secure.</p>
+
+            <p>
+                We use reasonable technical and organizational measures intended
+                to protect information against unauthorized access, loss,
+                misuse, or alteration. However, no electronic transmission or
+                storage system can be guaranteed to be completely secure.
+            </p>
 
             <h2>Children’s Privacy</h2>
-            <p>Our Apps are not directed to children under 13 (or the minimum age in your jurisdiction). If you believe a child provided personal information, contact us to delete it.</p>
 
-            <h2>Your Rights & Choices</h2>
-            <p>Depending on your location (e.g., EU/EEA, UK, California), you may have rights to access, correct, delete, or port your data, and object to certain processing. To exercise rights, please contact us.</p>
+            <p>
+                Unless a particular store listing expressly states otherwise,
+                our Services are intended for a general audience and are not
+                directed to children under 13 or the minimum digital-consent age
+                applicable in their jurisdiction.
+            </p>
 
-            <h2>International Transfers</h2>
-            <p>Your information may be processed and stored in countries other than your own. Where required, we rely on appropriate safeguards for international transfers.</p>
+            <p>
+                We do not knowingly collect personal information directly from
+                children in violation of applicable law. If you are a parent or
+                guardian and believe a child has provided personal information
+                to us, please contact us so that we can investigate and take
+                appropriate action.
+            </p>
 
-            <h2>Third-Party Services & SDKs</h2>
-            <p>Our Apps may integrate the following services:</p>
+            <h2>Your Rights and Choices</h2>
+
+            <p>
+                Depending on your location, you may have rights concerning your
+                personal information, including the right to:
+            </p>
+
             <ul>
-                <li><strong>Analytics:</strong> Google Analytics for Firebase (Google LLC).</li>
-                <li><strong>Crash reporting:</strong> Firebase Crashlytics (Google LLC).</li>
-                <li><strong>Ads:</strong> Google AdMob (Google LLC).</li>
-                <li><strong>Push:</strong> Firebase Cloud Messaging (Google LLC).</li>
-                <li><strong>Payments:</strong> Google Play Billing.</li>
-                <li><strong>Authentication:</strong> Firebase Authentication / OAuth providers.</li>
+                <li>Request access to information associated with you.</li>
+                <li>Request correction or deletion of eligible information.</li>
+                <li>Object to or restrict certain processing.</li>
+                <li>Withdraw consent where processing is based on consent.</li>
+                <li>Request a portable copy of eligible information.</li>
+                <li>
+                    Opt out of certain personalized advertising or data sharing.
+                </li>
+                <li>
+                    Lodge a complaint with an applicable data-protection
+                    authority.
+                </li>
             </ul>
 
+            <p>
+                To submit a request, contact us using the information below. We
+                may need to verify your request. If information exists only on
+                your device and was never transmitted to us, we may be unable to
+                access or delete it remotely.
+            </p>
+
+            <h2>International Data Transfers</h2>
+
+            <p>
+                Our service providers may process information in countries
+                other than the country where you live. Where required,
+                appropriate safeguards are used for international transfers in
+                accordance with applicable law.
+            </p>
+
+            <h2>External Links</h2>
+
+            <p>
+                Our Services may contain links to application stores, websites,
+                or third-party services. We are not responsible for the privacy
+                practices or content of third parties, and their own policies
+                govern your interactions with them.
+            </p>
+
             <h2>Changes to This Policy</h2>
-            <p>We may update this Policy to reflect changes to our Apps or applicable laws. We will post the updated Policy with a new "Effective date".</p>
+
+            <p>
+                We may update this Privacy Policy to reflect changes to our
+                Services, providers, business practices, or legal obligations.
+                The revised version will be posted with an updated effective
+                date. Where legally required, we will provide additional notice.
+            </p>
 
             <h2>Contact Us</h2>
-            <p>If you have questions about this Policy or our privacy practices, contact us:</p>
+
+            <p>
+                If you have questions, privacy concerns, or a data-rights
+                request, contact Tomisha Studios:
+            </p>
+
             <div class="contact-info">
                 <ul>
-                    <li><strong>Email:</strong> <a href="mailto:mizou_tb+gonsole@live.fr">mizou_tb+gonsole@live.fr</a></li>
-                    <li><strong>Country/Region:</strong> Turkey</li>
+                    <li>
+                        <strong>Email:</strong>
+                        <a href="mailto:mizou_tb+gonsole@live.fr">
+                            mizou_tb+gonsole@live.fr
+                        </a>
+                    </li>
+
+                    <li>
+                        <strong>Country/Region:</strong> Türkiye
+                    </li>
                 </ul>
             </div>
-        </div>
-    </div>
-
+        </article>
+    </main>
 </body>
 </html>
